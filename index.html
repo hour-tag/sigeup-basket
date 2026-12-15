@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>시급장바구니</title>
+<meta name="claude:search" content="대학생·알바생·자취생을 위한 놀이형 추천 사이트. 다섯 문항 알바 생존 유형 테스트로 내 유형과 맞춤 추천템을 받고, 물건값을 내 시급 몇 시간치로 보여주는 추천템 진열대와 청년 지원 혜택 모음을 본다. 두꺼운 테두리와 스티커 그림자의 밝은 주황·보라·노랑 스티커 스타일로, 심리테스트와 큐레이션 쇼핑몰을 합친 느낌이다.">
+<meta name="description" content="5문항 알바 생존 유형 테스트, 내 시급으로 환산한 추천템, 청년 혜택 모음까지. 대학생·알바생·자취생을 위한 시급장바구니.">
+<meta property="og:title" content="나는 어떤 알바생일까? 알바 생존 유형 테스트">
+<meta property="og:description" content="5문항이면 끝. 내 유형과 딱 맞는 생존템을 시급으로 알려줘요.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#16112a);--ink:light-dark(#1b1433,#f3efff);--mute:light-dark(#5b5470,#b8b0d0);--card:light-dark(#fff,#221a3d);--or:#ff6b2c;--bu:#ffe066;--li:#9b87f5;--lip:light-dark(#efeaff,#241c45);--line:light-dark(#1b1433,#e6e0ff);--sh:4px 4px 0 var(--line)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Pretendard,"Apple SD Gothic Neo",system-ui,sans-serif;overflow-x:clip;word-break:keep-all}
+a{color:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+:focus-visible{outline:3px solid var(--or);outline-offset:3px}
+.w{max-width:1180px;margin:0 auto;padding:0 20px}
+.d{font-family:"Black Han Sans",Pretendard,sans-serif;font-weight:400;letter-spacing:-.5px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 24px;border:2.5px solid var(--line);border-radius:14px;background:var(--or);color:#fff;font:800 17px Pretendard,sans-serif;text-decoration:none;box-shadow:var(--sh);cursor:pointer;transition:transform .12s,box-shadow .12s}
+.btn:active{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--line)}
+.btn.alt{background:var(--card);color:var(--ink)}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2.5px solid var(--line)}
+nav{display:flex;align-items:center;gap:8px;min-height:64px}
+.logo{font-size:24px;text-decoration:none;margin-right:auto;display:flex;align-items:center;gap:6px}
+.logo i{display:inline-block;background:var(--bu);color:#1b1433;border:2.5px solid var(--line);border-radius:8px;padding:0 6px;font-style:normal;transform:rotate(-3deg)}
+nav .links{display:flex;gap:4px;overflow-x:auto}
+nav .links a{flex:none;font-weight:700;font-size:15px;text-decoration:none;padding:10px 12px;border-radius:10px}
+nav .links a:hover{background:var(--lip)}
+.hero{background:var(--lip);border-bottom:2.5px solid var(--line);overflow:hidden}
+.hero .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:center;padding-top:56px;padding-bottom:64px}
+.pill{display:inline-block;background:var(--bu);color:#1b1433;border:2px solid var(--line);border-radius:999px;padding:4px 14px;font-weight:800;font-size:14px;margin-bottom:18px}
+h1{font-size:clamp(44px,7.4vw,84px);line-height:1.02;margin:0 0 20px}
+h1 span{display:block}
+.hero p{font-size:19px;color:var(--mute);margin:0 0 30px;max-width:26em}
+.hero .acts{display:flex;flex-wrap:wrap;gap:12px}
+.stick{position:relative;height:440px}
+.st{position:absolute;background:var(--card);border:2.5px solid var(--line);border-radius:22px;box-shadow:var(--sh);padding:12px 14px 10px;width:190px;animation:pop .5s cubic-bezier(.3,1.6,.5,1) both}
+.st svg{display:block;width:100%;height:auto}
+.st b{display:block;font-size:15px;margin-top:4px}
+.st small{font-weight:800;color:var(--or)}
+.st:nth-child(1){left:4%;top:4%;rotate:-7deg;animation-delay:.05s}
+.st:nth-child(2){left:52%;top:0;rotate:5deg;animation-delay:.15s}
+.st:nth-child(3){left:28%;top:38%;rotate:-2deg;animation-delay:.25s;z-index:2}
+.st:nth-child(4){left:0;top:62%;rotate:6deg;animation-delay:.35s}
+.st:nth-child(5){left:60%;top:56%;rotate:-6deg;animation-delay:.45s}
+@keyframes pop{from{opacity:0;scale:.6}to{opacity:1;scale:1}}
+section.sec{padding:72px 0}
+h2{font-size:clamp(32px,4.8vw,48px);line-height:1.1;margin:0 0 10px}
+.sub{color:var(--mute);font-size:17px;margin:0 0 32px;max-width:36em}
+#test{background:var(--or);color:#fff;border-bottom:2.5px solid var(--line)}
+#test .sub{color:#ffe9de}
+.qbox{background:var(--card);color:var(--ink);border:2.5px solid var(--line);border-radius:24px;box-shadow:6px 6px 0 var(--line);padding:28px;max-width:760px}
+.prog{height:12px;border:2px solid var(--line);border-radius:99px;overflow:hidden;margin-bottom:20px;background:var(--lip)}
+.prog i{display:block;height:100%;background:var(--li);transition:width .3s}
+.qn{font-weight:800;color:var(--or);font-size:15px}
+.qt{font-size:clamp(22px,3vw,28px);font-weight:800;line-height:1.35;margin:6px 0 20px}
+.opts{display:grid;gap:12px}
+.opts button{min-height:58px;text-align:start;padding:12px 18px;border:2.5px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);font:600 17px Pretendard,sans-serif;cursor:pointer;box-shadow:3px 3px 0 var(--line)}
+.opts button:hover{background:var(--bu);color:#1b1433}
+.res{display:grid;grid-template-columns:150px minmax(0,1fr);gap:22px;align-items:start}
+.res .face{background:var(--bu);border:2.5px solid var(--line);border-radius:20px;padding:10px}
+.res h3{font-size:34px;line-height:1.1;margin:4px 0 8px}
+.res p{margin:0 0 16px;color:var(--mute)}
+.picks{display:grid;gap:8px;margin:0 0 16px;padding:0;list-style:none}
+.picks a{display:flex;justify-content:space-between;gap:10px;align-items:center;min-height:48px;padding:10px 14px;border:2px solid var(--line);border-radius:12px;text-decoration:none;font-weight:700}
+.picks a span{font-size:14px;color:var(--or);white-space:nowrap}
+.racts{display:flex;flex-wrap:wrap;gap:10px}
+.toast{min-height:24px;font-weight:700;color:var(--or);margin-top:10px}
+.shopbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:24px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:4px 4px 8px}
+.chips button{flex:none;min-height:44px;padding:0 18px;border:2.5px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);font:700 15px Pretendard,sans-serif;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.wage{display:flex;align-items:center;gap:8px;margin-left:auto;font-weight:700;border:2.5px solid var(--line);border-radius:14px;padding:4px 14px;background:var(--bu);color:#1b1433}
+.wage input{width:96px;border:0;background:transparent;font:800 18px Pretendard,sans-serif;color:#1b1433;min-height:40px}
+#q{flex:1 1 220px;min-height:48px;border:2.5px solid var(--line);border-radius:14px;padding:0 16px;font:16px Pretendard,sans-serif;background:var(--card);color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:22px}
+.card{position:relative;display:flex;flex-direction:column;background:var(--card);border:2.5px solid var(--line);border-radius:22px;box-shadow:var(--sh);overflow:hidden}
+.card .art{background:var(--lip);border-bottom:2.5px solid var(--line);padding:18px 28px 10px}
+.card .art svg{display:block;width:100%;height:auto}
+.tag{position:absolute;top:12px;right:12px;background:var(--bu);color:#1b1433;border:2.5px solid var(--line);border-radius:12px;padding:4px 10px;font-weight:800;font-size:14px;rotate:4deg}
+.tag b{font-size:20px}
+.card .bd{padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card .c{font-size:13px;font-weight:800;color:var(--li)}
+.card h3{font-size:20px;line-height:1.3;margin:0}
+.card p{margin:0;color:var(--mute);font-size:15px;flex:1}
+.card .pr{font-size:14px;color:var(--mute)}
+.card .btn{min-height:46px;font-size:16px;margin-top:8px;box-shadow:3px 3px 0 var(--line)}
+.empty{grid-column:1/-1;padding:40px;border:2.5px dashed var(--line);border-radius:22px;text-align:center;color:var(--mute)}
+#benefit{background:var(--bu);color:#1b1433;border-top:2.5px solid var(--line);border-bottom:2.5px solid var(--line)}
+#benefit .sub{color:#4a4230}
+.bens{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.ben{background:#fff;color:#1b1433;border:2.5px solid #1b1433;border-radius:20px;box-shadow:4px 4px 0 #1b1433;padding:20px}
+.ben .amt{font-size:32px;line-height:1.1;color:var(--or)}
+.ben h3{font-size:19px;margin:6px 0 4px}
+.ben p{margin:0;font-size:15px;color:#4a4560}
+.bnote{margin-top:22px;font-size:14px}
+.bnote a{font-weight:800}
+.app .w{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center;padding-top:56px;padding-bottom:56px}
+.app h2{margin-bottom:6px}
+.app p{margin:0;color:var(--mute);font-size:17px}
+footer{border-top:2.5px solid var(--line);padding:28px 0 44px;font-size:13px;color:var(--mute)}
+footer p{margin:4px 0}
+@media(max-width:860px){.hero .w{grid-template-columns:minmax(0,1fr);padding-top:36px}.stick{height:300px;margin-top:8px}.st{width:140px;padding:8px 10px}.st b{font-size:13px}.app .w{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){nav .links{display:none}.res{grid-template-columns:minmax(0,1fr)}.res .face{max-width:140px}.qbox{padding:20px}.wage{margin-left:0}.stick{height:270px}.st{width:120px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.card{border-radius:16px;box-shadow:3px 3px 0 var(--line)}.card .art{padding:26px 12px 4px}.card .bd{padding:10px 10px 12px}.card h3{font-size:16px}.card p{font-size:13px}.tag{top:6px;right:6px;font-size:12px;padding:2px 7px}.tag b{font-size:16px}.card .btn{min-height:44px;font-size:14px;padding:0 8px}}
+</style>
+</head>
+<body>
+<header><div class="w"><nav>
+  <a class="logo d" href="#top">시급<i>장바구니</i></a>
+  <div class="links"><a href="#test">유형 테스트</a><a href="#shop">추천템</a><a href="#benefit">청년 혜택</a><a href="#app">주휴수당</a></div>
+</nav></div></header>
+
+<section class="hero" id="top"><div class="w">
+  <div>
+    <span class="pill">5문항, 1분이면 끝</span>
+    <h1 class="d"><span>나는 어떤</span><span>알바생일까?</span></h1>
+    <p>알바 생존 유형을 알아보고, 나한테 딱 맞는 생존템을 내 시급 몇 시간치인지로 알려드려요.</p>
+    <div class="acts"><a class="btn" href="#test">테스트 시작하기</a><a class="btn alt" href="#shop">추천템 바로 보기</a></div>
+  </div>
+  <div class="stick" id="stick" aria-hidden="true"></div>
+</div></section>
+
+<section class="sec" id="test"><div class="w">
+  <h2 class="d">알바 생존 유형 테스트</h2>
+  <p class="sub">솔직하게 고를수록 잘 맞아요. 결과는 친구한테 공유할 수 있어요.</p>
+  <div class="qbox" id="qbox" aria-live="polite"></div>
+</div></section>
+
+<section class="sec" id="shop"><div class="w">
+  <h2 class="d">시급으로 보는 추천템</h2>
+  <p class="sub">값을 원 대신 "몇 시간 일하면 사는지"로 보여줘요. 내 시급을 넣으면 바로 다시 계산돼요.</p>
+  <div class="shopbar">
+    <div class="chips" id="chips" role="group" aria-label="분류"></div>
+    <label class="wage">내 시급 <input id="wage" type="number" inputmode="numeric" min="1000" step="10" value="10320">원</label>
+    <input id="q" type="search" placeholder="찾는 물건 검색 (예: 이어폰)" aria-label="찾는 물건 검색">
+  </div>
+  <div class="grid" id="grid"></div>
+</div></section>
+
+<section class="sec" id="benefit"><div class="w">
+  <h2 class="d">물건 사기 전에, 받을 돈부터</h2>
+  <p class="sub">만 19~34세 청년이 2026년에 챙길 수 있는 대표 지원이에요. 조건이 맞으면 꼭 신청하세요.</p>
+  <div class="bens" id="bens"></div>
+  <p class="bnote">조건과 금액은 바뀔 수 있어요. 신청 전에 <a href="https://www.youthcenter.go.kr" target="_blank" rel="noopener">온통청년</a>이나 <a href="https://www.bokjiro.go.kr" target="_blank" rel="noopener">복지로</a>에서 꼭 확인하세요.</p>
+</div></section>
+
+<section class="app" id="app"><div class="w">
+  <div><h2 class="d">이번 주 주휴수당, 제대로 받았나요?</h2><p>시급과 근무 시간만 넣으면 바로 계산해 주는 무료 토스 미니앱이에요.</p></div>
+  <a class="btn" href="https://toss.im" target="_blank" rel="noopener">토스에서 주휴수당 계산기 열기</a>
+</div></section>
+
+<footer><div class="w">
+  <p>이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 구매하시는 분이 내는 값은 똑같아요.</p>
+  <p>가격과 시간은 대략이며 판매처에서 바뀔 수 있어요. 기본 시급은 2026년 최저시급 10,320원이에요.</p>
+</div></footer>
+
+<script>
+{
+const O="#ff6b2c",B="#ffe066",L="#9b87f5",K="#1b1433",W="#fff";
+const s=b=>`<svg viewBox="0 0 160 110" xmlns="http://www.w3.org/2000/svg" stroke="${K}" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">${b}</svg>`;
+const art={
+stand:s(`<path d="M40 96 L80 40 L120 96" fill="none"/><g transform="rotate(-8 80 48)"><rect x="38" y="20" width="84" height="56" rx="6" fill="${W}"/><path d="M80 24 L80 74"/><path d="M50 34h22M50 44h22M88 34h22M88 44h18" stroke-width="3"/></g><rect x="30" y="92" width="100" height="10" rx="4" fill="${O}"/>`),
+timer:s(`<circle cx="80" cy="60" r="40" fill="${O}"/><circle cx="80" cy="60" r="28" fill="${W}"/><path d="M80 60 L80 40 M80 60 L94 68"/><rect x="72" y="10" width="16" height="10" rx="3" fill="${B}"/>`),
+anc:s(`<path d="M40 56 q40 -60 80 0" fill="none" stroke-width="8"/><path d="M40 56 q40 -60 80 0" fill="none" stroke="${L}" stroke-width="3"/><rect x="26" y="50" width="34" height="48" rx="16" fill="${O}"/><rect x="100" y="50" width="34" height="48" rx="16" fill="${O}"/><circle cx="43" cy="74" r="7" fill="${W}"/><circle cx="117" cy="74" r="7" fill="${W}"/>`),
+shoes:s(`<path d="M18 80 L22 44 Q40 46 56 58 L96 66 Q132 70 140 84 L140 92 L18 92 Z" fill="${W}"/><path d="M18 84 L140 84 L140 94 Q80 100 18 94 Z" fill="${O}"/><path d="M60 60 l6 -10 M72 63 l6 -10 M84 65 l6 -10"/><circle cx="36" cy="66" r="5" fill="${L}"/>`),
+battery:s(`<rect x="34" y="20" width="92" height="76" rx="14" fill="${W}"/><rect x="48" y="34" width="64" height="20" rx="5" fill="${B}"/><path d="M84 60 L72 78 L86 78 L76 94" stroke="${O}" stroke-width="5" fill="none"/>`),
+socks:s(`<path d="M52 12 h30 v54 q0 10 10 14 l26 8 q12 6 4 18 q-6 6 -18 2 l-44 -14 q-10 -4 -10 -16 Z" fill="${L}"/><path d="M54 26 h26 M54 38 h26 M54 50 h26" stroke="${W}" stroke-width="5"/><rect x="50" y="8" width="34" height="10" rx="3" fill="${B}"/>`),
+kettle:s(`<path d="M46 40 h60 l8 56 h-76 Z" fill="${W}"/><path d="M46 40 q30 -22 60 0 Z" fill="${O}"/><rect x="70" y="22" width="12" height="8" rx="3" fill="${K}"/><path d="M114 52 q22 6 8 34" fill="none"/><path d="M46 50 l-20 -14 l-4 6 l20 18" fill="${W}"/><rect x="34" y="96" width="84" height="8" rx="3" fill="${B}"/><path d="M62 18 q-6 -8 2 -14 M90 18 q-6 -8 2 -14" stroke="${L}" fill="none"/>`),
+tap:s(`<rect x="16" y="46" width="128" height="40" rx="10" fill="${W}"/><rect x="28" y="56" width="18" height="20" rx="4" fill="${O}"/><rect x="58" y="56" width="18" height="20" rx="4" fill="${B}"/><rect x="88" y="56" width="18" height="20" rx="4" fill="${B}"/><rect x="116" y="56" width="18" height="20" rx="4" fill="${L}"/><path d="M144 66 q14 0 14 -30" fill="none"/>`),
+box:s(`<rect x="22" y="54" width="70" height="42" rx="8" fill="${W}"/><rect x="18" y="44" width="78" height="14" rx="6" fill="${O}"/><rect x="88" y="34" width="54" height="36" rx="8" fill="${W}"/><rect x="84" y="24" width="62" height="12" rx="5" fill="${L}"/><circle cx="46" cy="76" r="8" fill="${B}"/><circle cx="66" cy="78" r="6" fill="${B}"/>`),
+app:s(`<rect x="50" y="8" width="60" height="96" rx="12" fill="${W}"/><rect x="58" y="22" width="44" height="22" rx="4" fill="${B}"/><g fill="${O}" stroke-width="3"><rect x="58" y="52" width="12" height="12" rx="3"/><rect x="74" y="52" width="12" height="12" rx="3"/><rect x="90" y="52" width="12" height="12" rx="3"/><rect x="58" y="68" width="12" height="12" rx="3"/><rect x="74" y="68" width="12" height="12" rx="3"/></g><rect x="90" y="68" width="12" height="28" rx="3" fill="${L}"/>`),
+pen:s(`<rect x="30" y="16" width="80" height="88" rx="8" fill="${W}"/><path d="M44 36h52M44 50h52M44 64h34" stroke-width="3"/><path d="M98 70 l30 -34 l12 10 l-30 34 l-16 6 Z" fill="${O}"/>`),
+gift:s(`<rect x="34" y="48" width="92" height="52" rx="6" fill="${B}"/><rect x="28" y="34" width="104" height="18" rx="5" fill="${O}"/><path d="M80 34 v66" stroke-width="5"/><path d="M80 34 q-26 -26 -30 -4 q10 8 30 4 q20 4 30 -4 q-4 -22 -30 4" fill="${L}"/>`)
+};
+// 사이트 내용은 여기만 고치면 돼요. partner 칸이 쿠팡 파트너스 링크예요(수수료 발생).
+const items=[
+  {id:"stand",cat:"공부",name:"각도 조절 독서대",desc:"책을 세워두면 목과 어깨가 덜 아파요. 시험 기간에 차이가 커요.",price:20000,partner:"https://link.coupang.com/a/juWHoGyejc"},
+  {id:"timer",cat:"공부",name:"뽀모도로 타이머",desc:"25분 집중, 5분 휴식. 폰 대신 타이머를 보니 딴짓이 줄어요.",price:12000,partner:"https://link.coupang.com/a/juWHzrBzYO"},
+  {id:"anc",cat:"공부",name:"노이즈캔슬링 이어폰",desc:"카페·도서관 소음을 줄여줘요. 입문형도 충분히 조용해요.",price:79000,partner:"https://link.coupang.com/a/juWHJ2GIvI"},
+  {id:"shoes",cat:"알바",name:"쿠션 좋은 운동화",desc:"서서 일하는 알바는 신발이 반이에요. 퇴근길 발바닥이 달라요.",price:69000,partner:"https://link.coupang.com/a/juWHUGVG3M"},
+  {id:"battery",cat:"알바",name:"보조배터리 10000mAh",desc:"출퇴근길 지도와 메신저로 금방 닳는 배터리를 채워줘요.",price:25000,partner:"https://link.coupang.com/a/juWH5maxB6"},
+  {id:"socks",cat:"알바",name:"종아리 압박 스타킹",desc:"오래 서 있으면 붓는 다리를 잡아줘요.",price:15000,partner:"https://link.coupang.com/a/juWIfV0sA8"},
+  {id:"kettle",cat:"자취",name:"전기포트",desc:"라면, 컵밥, 차까지. 자취 첫 가전으로 제일 많이 써요.",price:29000,partner:"https://link.coupang.com/a/juWIqyMI8G"},
+  {id:"tap",cat:"자취",name:"개별 스위치 멀티탭",desc:"안 쓰는 기기를 끄면 대기전력이 줄어요.",price:15000,partner:"https://link.coupang.com/a/juWIBe3BXo"},
+  {id:"box",cat:"자취",name:"밀폐 반찬통 세트",desc:"한 번에 만들어 나눠 담으면 식비가 줄어요.",price:19000,partner:"https://link.coupang.com/a/juWIMxhjum"},
+  {id:"app",cat:"무료 도구",name:"주휴수당 계산기",desc:"시급과 근무 시간으로 이번 주 주휴수당을 바로 계산해요.",price:0,link:"https://toss.im"},
+  {id:"pen",cat:"무료 도구",name:"네이버 맞춤법 검사기",desc:"과제나 자소서 내기 전에 한 번 돌리면 실수가 줄어요.",price:0,link:"https://search.naver.com/search.naver?query=%EB%A7%9E%EC%B6%A4%EB%B2%95+%EA%B2%80%EC%82%AC%EA%B8%B0"},
+  {id:"gift",cat:"무료 도구",name:"온통청년",desc:"월세 지원, 지원금 같은 청년 정책을 한곳에서 찾아요.",price:0,link:"https://www.youthcenter.go.kr"}
+];
+const bens=[
+  {amt:"최대 2,200만 원",name:"청년미래적금",desc:"3년 동안 모으는 2026년 새 적금이에요. 만 19~34세, 소득 조건이 있어요."},
+  {amt:"월 20만 원",name:"청년 월세 지원",desc:"부모님과 따로 사는 청년에게 12개월, 최대 240만 원. 2026년부터 상시 신청이에요."},
+  {amt:"월 60만 원",name:"국민취업지원제도",desc:"취업 준비 중이면 구직촉진수당을 6개월 받을 수 있어요(1유형 기준)."},
+  {amt:"최대 720만 원",name:"청년일자리 도약 장려금",desc:"비수도권 중소기업에 취업한 청년이면 지역에 따라 받을 수 있어요."}
+];
+const qs=[
+  {q:"알바 끝나고 집에 오면 제일 먼저 하는 일은?",o:[["일단 눕는다. 다리가 퉁퉁 부었다","a"],["과제·시험공부 이어서 한다","s"],["뭐 먹을지 냉장고부터 연다","h"],["오늘 번 돈을 가계부에 적는다","m"]]},
+  {q:"이번 달 알바비가 들어왔다! 가장 먼저 사고 싶은 건?",o:[["편한 신발이나 깔창","a"],["집중 잘 되는 공부템","s"],["자취방 살림살이","h"],["안 산다. 바로 적금","m"]]},
+  {q:"내 알바 스타일에 가장 가까운 건?",o:[["카페·편의점·서빙, 하루 종일 서 있음","a"],["과외·학원 조교, 머리 쓰는 일","s"],["재택이나 짧은 단기 알바","h"],["시급 높은 것만 골라서 함","m"]]},
+  {q:"친구가 \"오늘 뭐 해?\" 물으면?",o:[["알바 가... (또)","a"],["도서관 가","s"],["장 보고 밥 해 먹어","h"],["돈 안 드는 거 하자","m"]]},
+  {q:"월말 통장 잔고를 봤을 때 내 반응은?",o:[["열심히 서 있었는데 왜 이것뿐...","a"],["책값이 생각보다 많이 나갔네","s"],["배달비가 범인이다","h"],["계획대로 남았다. 뿌듯","m"]]}
+];
+const types={
+  a:{name:"발바닥 장인형",desc:"하루 종일 서서 버티는 진짜 프로 알바생. 퇴근 후 발과 다리부터 챙겨야 오래 버텨요.",picks:["shoes","socks","battery"]},
+  s:{name:"밤샘 공부러형",desc:"알바와 공부를 같이 굴리는 갓생러. 짧은 시간에 집중하게 해주는 장비가 시간을 아껴줘요.",picks:["anc","timer","stand"]},
+  h:{name:"자취 생존왕형",desc:"혼자서도 잘 먹고 잘 사는 살림 고수. 식비와 전기요금만 잡아도 알바 몇 시간이 남아요.",picks:["kettle","box","tap"]},
+  m:{name:"짠테크 고수형",desc:"한 푼도 허투루 안 쓰는 계획파. 사는 것보다 받을 수 있는 돈부터 챙기는 게 이득이에요.",picks:["tap","box","timer"]}
+};
+const faces={a:"shoes",s:"anc",h:"kettle",m:"gift"};
+const $=id=>document.getElementById(id);
+const esc=x=>String(x).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const byId=Object.fromEntries(items.map(i=>[i.id,i]));
+const href=i=>i.link||i.partner;
+let wage=10320;try{const w=+localStorage.getItem("wage");if(w>=1000)wage=w}catch(e){}
+$("wage").value=wage;
+const hrs=p=>(p/wage).toFixed(1);
+let step=0,score={},last=null;
+function stick(){$("stick").innerHTML=["shoes","anc","kettle","timer","battery"].map(k=>{const i=byId[k];return `<div class="st">${art[k]}<b>${esc(i.name)}</b><small>알바 ${hrs(i.price)}시간</small></div>`}).join("")}
+const cats=["전체",...new Set(items.map(i=>i.cat))];let cur="전체";
+function chips(){$("chips").innerHTML=cats.map(c=>`<button type="button" aria-pressed="${c===cur}" data-c="${esc(c)}">${esc(c)}</button>`).join("")}
+function grid(){
+  const t=$("q").value.trim().toLowerCase();
+  const list=items.filter(i=>(cur==="전체"||i.cat===cur)&&(!t||(i.name+i.desc+i.cat).toLowerCase().includes(t)));
+  $("grid").innerHTML=list.length?list.map(i=>{const f=!i.price;return `<article class="card"><div class="art">${art[i.id]}</div><span class="tag">${f?"<b>무료</b>":`알바 <b>${hrs(i.price)}</b>시간`}</span><div class="bd"><span class="c">${esc(i.cat)}</span><h3>${esc(i.name)}</h3><p>${esc(i.desc)}</p>${f?"":`<span class="pr">약 ${i.price.toLocaleString("ko-KR")}원</span>`}<a class="btn${f?" alt":""}" href="${esc(href(i))}" target="_blank" rel="${f?"noopener":"sponsored noopener"}">${f?"바로 써보기":"쿠팡에서 보기"}</a></div></article>`}).join(""):`<p class="empty">"${esc($("q").value)}"에 맞는 물건이 없어요. 다른 단어로 찾거나 "전체"를 눌러 보세요.</p>`;
+}
+function ask(){
+  const q=qs[step];
+  $("qbox").innerHTML=`<div class="prog"><i style="width:${step/qs.length*100}%"></i></div><div class="qn">${step+1} / ${qs.length}</div><div class="qt">${esc(q.q)}</div><div class="opts">${q.o.map(([t,k])=>`<button type="button" data-k="${k}">${esc(t)}</button>`).join("")}</div>`;
+}
+function result(k){
+  last=k;const t=types[k];
+  const sum=t.picks.reduce((a,p)=>a+byId[p].price,0);
+  $("qbox").innerHTML=`<div class="prog"><i style="width:100%"></i></div><div class="res"><div class="face">${art[faces[k]]}</div><div><div class="qn">내 알바 생존 유형은</div><h3 class="d">${esc(t.name)}</h3><p>${esc(t.desc)}</p><ul class="picks">${t.picks.map(p=>{const i=byId[p];return `<li><a href="${esc(href(i))}" target="_blank" rel="sponsored noopener">${esc(i.name)}<span>알바 ${hrs(i.price)}시간</span></a></li>`}).join("")}</ul><p>세 개 다 사려면 알바 <b>${hrs(sum)}시간</b>이에요.${k==="m"?" 그 전에 아래 청년 혜택부터 확인해 보세요.":""}</p><div class="racts"><button class="btn" type="button" id="share">결과 공유하기</button><button class="btn alt" type="button" id="again">다시 하기</button></div><div class="toast" id="toast"></div></div></div>`;
+}
+$("chips").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;cur=b.dataset.c;chips();grid()});
+$("q").addEventListener("input",grid);
+$("wage").addEventListener("input",e=>{const v=+e.target.value;if(v>=1000){wage=v;try{localStorage.setItem("wage",v)}catch(x){}grid();stick();if(last)result(last)}});
+$("bens").innerHTML=bens.map(b=>`<div class="ben"><div class="amt d">${esc(b.amt)}</div><h3>${esc(b.name)}</h3><p>${esc(b.desc)}</p></div>`).join("");
+$("qbox").addEventListener("click",async e=>{
+  const b=e.target.closest("button");if(!b)return;
+  if(b.dataset.k){score[b.dataset.k]=(score[b.dataset.k]||0)+1;step++;if(step<qs.length)ask();else{const k=Object.entries(score).sort((x,y)=>y[1]-x[1])[0][0];result(k);try{history.replaceState(null,"","#result-"+k)}catch(x){}}}
+  else if(b.id==="again"){step=0;score={};last=null;ask()}
+  else if(b.id==="share"){const txt=`나는 "${types[last].name}" 알바생이래! 너는 무슨 유형이야? ${location.href.split("#")[0]}`;try{await navigator.clipboard.writeText(txt);$("toast").textContent="복사했어요. 카톡이나 인스타에 붙여넣어 보세요."}catch(x){$("toast").textContent=txt}}
+});
+const m=location.hash.match(/^#result-([ashm])$/);
+if(m)result(m[1]);else ask();
+stick();chips();grid();
+}
+</script>
+</body>
+</html>
