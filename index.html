@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>시급장바구니 | 알바 생존 유형 테스트·시급 환산 추천템</title>
-<meta name="claude:search" content="대학생·알바생·자취생을 위한 놀이형 추천 사이트. 다섯 문항 알바 생존 유형 테스트로 내 유형과 맞춤 추천템을 받고, 물건값을 내 시급 몇 시간치로 보여주는 추천템 진열대와 청년 지원 혜택 모음을 본다. 두꺼운 테두리와 스티커 그림자의 밝은 주황·보라·노랑 스티커 스타일로, 심리테스트와 큐레이션 쇼핑몰을 합친 느낌이다.">
-<meta name="description" content="5문항 알바 생존 유형 테스트, 내 시급으로 환산한 추천템, 청년 혜택 모음까지. 대학생·알바생·자취생을 위한 시급장바구니.">
-<meta property="og:title" content="나는 어떤 알바생일까? 알바 생존 유형 테스트">
-<meta property="og:description" content="5문항이면 끝. 내 유형과 딱 맞는 생존템을 시급으로 알려줘요.">
+<title>시급장바구니 | 청년 생존 유형 테스트·내 시급으로 보는 추천템</title>
+<meta name="claude:search" content="학생·취준생·사회초년생·자취생 등 청년 전체를 위한 놀이형 추천 사이트. 다섯 문항 청년 생존 유형 테스트로 내 유형과 맞춤 생존템을 받고, 물건값을 내 시급이나 월급 기준 몇 시간 일해야 사는지로 보여주는 추천템 진열대와 청년 지원 혜택 모음을 본다. 두꺼운 테두리와 스티커 그림자의 밝은 주황·보라·노랑 스티커 스타일.">
+<meta name="description" content="5문항 청년 생존 유형 테스트, 내 시급·월급으로 환산한 추천템, 2026 청년 혜택 모음까지. 학생·취준생·직장인·자취생을 위한 시급장바구니.">
+<meta property="og:title" content="나는 어떤 청년일까? 청년 생존 유형 테스트">
+<meta property="og:description" content="5문항이면 끝. 내 유형에 맞는 생존템을 내 시급 몇 시간치인지로 알려줘요.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://tjdwo357-dotcom.github.io/sigeup-basket/">
 <meta property="og:site_name" content="시급장바구니">
@@ -118,6 +118,7 @@ footer{border-top:2.5px solid var(--line);padding:28px 0 44px;font-size:13px;col
 footer p{margin:4px 0}
 @media(max-width:860px){.hero .w{grid-template-columns:minmax(0,1fr);padding-top:36px}.stick{height:300px;margin-top:8px}.st{width:140px;padding:8px 10px}.st b{font-size:13px}.app .w{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:560px){nav .links{display:none}.res{grid-template-columns:minmax(0,1fr)}.res .face{max-width:140px}.qbox{padding:20px}.wage{margin-left:0}.stick{height:270px}.st{width:120px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.card{border-radius:16px;box-shadow:3px 3px 0 var(--line)}.card .art{padding:26px 12px 4px}.card .bd{padding:10px 10px 12px}.card h3{font-size:16px}.card p{font-size:13px}.tag{top:6px;right:6px;font-size:12px;padding:2px 7px}.tag b{font-size:16px}.card .btn{min-height:44px;font-size:14px;padding:0 8px}}
+.wage select{font:inherit;font-weight:800;border:2px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);padding:2px 4px}
 </style>
 </head>
 <body>
@@ -128,27 +129,27 @@ footer p{margin:4px 0}
 
 <section class="hero" id="top"><div class="w">
   <div>
-    <span class="pill">5문항, 1분이면 끝</span>
-    <h1 class="d"><span>나는 어떤</span><span>알바생일까?</span></h1>
-    <p>알바 생존 유형을 알아보고, 나한테 딱 맞는 생존템을 내 시급 몇 시간치인지로 알려드려요.</p>
+    <span class="pill">학생·취준생·직장인 모두, 5문항</span>
+    <h1 class="d"><span>나는 어떤</span><span>청년일까?</span></h1>
+    <p>출근·공부·자취 중 내 생존 유형을 알아보고, 딱 맞는 생존템을 내 시급 몇 시간치인지로 알려드려요.</p>
     <div class="acts"><a class="btn" href="#test">테스트 시작하기</a><a class="btn alt" href="#shop">추천템 바로 보기</a></div>
   </div>
   <div class="stick" id="stick" aria-hidden="true"></div>
 </div></section>
 
 <section class="sec" id="test"><div class="w">
-  <h2 class="d">알바 생존 유형 테스트</h2>
+  <h2 class="d">청년 생존 유형 테스트</h2>
   <p class="sub">솔직하게 고를수록 잘 맞아요. 결과는 친구한테 공유할 수 있어요.</p>
   <div class="qbox" id="qbox" aria-live="polite"></div>
 </div></section>
 
 <section class="sec" id="shop"><div class="w">
   <h2 class="d">시급으로 보는 추천템</h2>
-  <p class="sub">값을 원 대신 "몇 시간 일하면 사는지"로 보여줘요. 내 시급을 넣으면 바로 다시 계산돼요.</p>
+  <p class="sub">값을 원 대신 "몇 시간 일하면 사는지"로 보여줘요. 내 시급이나 월급을 넣으면 바로 다시 계산돼요.</p>
   <div class="shopbar">
     <div class="chips" id="chips" role="group" aria-label="분류"></div>
-    <label class="wage">내 시급 <input id="wage" type="number" inputmode="numeric" min="1000" step="10" value="10320">원</label>
-    <input id="q" type="search" placeholder="찾는 물건 검색 (예: 이어폰)" aria-label="찾는 물건 검색">
+    <label class="wage">내 <select id="wmode" aria-label="시급 또는 월급"><option value="h">시급</option><option value="m">월급</option></select> <input id="wage" type="number" inputmode="numeric" min="1000" step="10" value="10320" aria-label="금액">원</label>
+    <input id="q" type="search" placeholder="찾는 물건 검색 (예: 텀블러)" aria-label="찾는 물건 검색">
   </div>
   <div class="grid" id="grid"></div>
 </div></section>
@@ -167,7 +168,7 @@ footer p{margin:4px 0}
 
 <footer><div class="w">
   <p>이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 구매하시는 분이 내는 값은 똑같아요.</p>
-  <p>가격과 시간은 대략이며 판매처에서 바뀔 수 있어요. 기본 시급은 2026년 최저시급 10,320원이에요.</p>
+  <p>가격과 시간은 대략이며 판매처에서 바뀔 수 있어요. 기본값은 2026년 최저시급 10,320원이고, 월급은 한 달 209시간 기준으로 시급으로 바꿔요.</p>
 </div></footer>
 
 <script>
@@ -186,21 +187,28 @@ tap:s(`<rect x="16" y="46" width="128" height="40" rx="10" fill="${W}"/><rect x=
 box:s(`<rect x="22" y="54" width="70" height="42" rx="8" fill="${W}"/><rect x="18" y="44" width="78" height="14" rx="6" fill="${O}"/><rect x="88" y="34" width="54" height="36" rx="8" fill="${W}"/><rect x="84" y="24" width="62" height="12" rx="5" fill="${L}"/><circle cx="46" cy="76" r="8" fill="${B}"/><circle cx="66" cy="78" r="6" fill="${B}"/>`),
 app:s(`<rect x="50" y="8" width="60" height="96" rx="12" fill="${W}"/><rect x="58" y="22" width="44" height="22" rx="4" fill="${B}"/><g fill="${O}" stroke-width="3"><rect x="58" y="52" width="12" height="12" rx="3"/><rect x="74" y="52" width="12" height="12" rx="3"/><rect x="90" y="52" width="12" height="12" rx="3"/><rect x="58" y="68" width="12" height="12" rx="3"/><rect x="74" y="68" width="12" height="12" rx="3"/></g><rect x="90" y="68" width="12" height="28" rx="3" fill="${L}"/>`),
 pen:s(`<rect x="30" y="16" width="80" height="88" rx="8" fill="${W}"/><path d="M44 36h52M44 50h52M44 64h34" stroke-width="3"/><path d="M98 70 l30 -34 l12 10 l-30 34 l-16 6 Z" fill="${O}"/>`),
+laptop:s(`<path d="M36 98 L64 66 L96 66 L124 98" fill="${L}"/><g transform="rotate(-10 80 50)"><rect x="34" y="14" width="92" height="58" rx="6" fill="${W}"/><rect x="44" y="24" width="72" height="38" rx="3" fill="${B}"/></g><rect x="28" y="96" width="104" height="8" rx="3" fill="${O}"/>`),
+tumbler:s(`<path d="M56 30 h48 l-6 72 h-36 Z" fill="${W}"/><rect x="50" y="16" width="60" height="16" rx="5" fill="${O}"/><rect x="60" y="56" width="40" height="22" rx="4" fill="${L}"/><path d="M110 40 q18 4 8 30" fill="none"/>`),
+roller:s(`<rect x="20" y="40" width="120" height="40" rx="20" fill="${L}"/><path d="M44 42v36M64 42v36M84 42v36M104 42v36M124 44v32" stroke="${W}" stroke-width="4"/><ellipse cx="140" cy="60" rx="8" ry="20" fill="${O}"/><path d="M30 96h100" stroke-width="5"/>`),
+fryer:s(`<rect x="42" y="14" width="76" height="90" rx="18" fill="${W}"/><rect x="50" y="52" width="60" height="40" rx="8" fill="${O}"/><rect x="66" y="68" width="28" height="7" rx="3" fill="${K}"/><circle cx="80" cy="32" r="9" fill="${B}"/><path d="M80 32 l5 -4"/>`),
 gift:s(`<rect x="34" y="48" width="92" height="52" rx="6" fill="${B}"/><rect x="28" y="34" width="104" height="18" rx="5" fill="${O}"/><path d="M80 34 v66" stroke-width="5"/><path d="M80 34 q-26 -26 -30 -4 q10 8 30 4 q20 4 30 -4 q-4 -22 -30 4" fill="${L}"/>`)
 };
 // 사이트 내용은 여기만 고치면 돼요. partner 칸이 쿠팡 파트너스 링크예요(수수료 발생).
 const items=[
-  {id:"stand",cat:"공부",name:"각도 조절 독서대",desc:"책을 세워두면 목과 어깨가 덜 아파요. 시험 기간에 차이가 커요.",price:20000,partner:"https://link.coupang.com/a/juWHoGyejc"},
-  {id:"timer",cat:"공부",name:"뽀모도로 타이머",desc:"25분 집중, 5분 휴식. 폰 대신 타이머를 보니 딴짓이 줄어요.",price:12000,partner:"https://link.coupang.com/a/juWHzrBzYO"},
-  {id:"anc",cat:"공부",name:"노이즈캔슬링 이어폰",desc:"카페·도서관 소음을 줄여줘요. 입문형도 충분히 조용해요.",price:79000,partner:"https://link.coupang.com/a/juWHJ2GIvI"},
-  {id:"shoes",cat:"알바",name:"쿠션 좋은 운동화",desc:"서서 일하는 알바는 신발이 반이에요. 퇴근길 발바닥이 달라요.",price:69000,partner:"https://link.coupang.com/a/juWHUGVG3M"},
-  {id:"battery",cat:"알바",name:"보조배터리 10000mAh",desc:"출퇴근길 지도와 메신저로 금방 닳는 배터리를 채워줘요.",price:25000,partner:"https://link.coupang.com/a/juWH5maxB6"},
-  {id:"socks",cat:"알바",name:"종아리 압박 스타킹",desc:"오래 서 있으면 붓는 다리를 잡아줘요.",price:15000,partner:"https://link.coupang.com/a/juWIfV0sA8"},
-  {id:"kettle",cat:"자취",name:"전기포트",desc:"라면, 컵밥, 차까지. 자취 첫 가전으로 제일 많이 써요.",price:29000,partner:"https://link.coupang.com/a/juWIqyMI8G"},
-  {id:"tap",cat:"자취",name:"개별 스위치 멀티탭",desc:"안 쓰는 기기를 끄면 대기전력이 줄어요.",price:15000,partner:"https://link.coupang.com/a/juWIBe3BXo"},
-  {id:"box",cat:"자취",name:"밀폐 반찬통 세트",desc:"한 번에 만들어 나눠 담으면 식비가 줄어요.",price:19000,partner:"https://link.coupang.com/a/juWIMxhjum"},
-  {id:"app",cat:"무료 도구",name:"주휴수당 계산기",desc:"시급과 근무 시간으로 이번 주 주휴수당을 바로 계산해요.",price:0,link:"https://toss.im"},
-  {id:"pen",cat:"무료 도구",name:"네이버 맞춤법 검사기",desc:"과제나 자소서 내기 전에 한 번 돌리면 실수가 줄어요.",price:0,link:"https://search.naver.com/search.naver?query=%EB%A7%9E%EC%B6%A4%EB%B2%95+%EA%B2%80%EC%82%AC%EA%B8%B0"},
+  {id:"shoes",cat:"출근·이동",name:"쿠션 좋은 운동화",desc:"하루 1만 보를 넘기면 신발이 반이에요. 퇴근길 발바닥이 달라요.",price:69000,partner:"https://link.coupang.com/a/juWHUGVG3M"},
+  {id:"anc",cat:"출근·이동",name:"노이즈캔슬링 이어폰",desc:"지하철·버스 소음을 줄여줘요. 출근길이 덜 피곤해요.",price:79000,partner:"https://link.coupang.com/a/juWHJ2GIvI"},
+  {id:"battery",cat:"출근·이동",name:"보조배터리 10000mAh",desc:"지도·메신저로 금방 닳는 배터리를 하루 한 번 꽉 채워줘요.",price:25000,partner:"https://link.coupang.com/a/juWH5maxB6"},
+  {id:"laptop",cat:"공부·일",name:"노트북 거치대",desc:"화면을 눈높이로 올리면 거북목이 줄어요. 재택·카공 필수.",price:25000,partner:"https://link.coupang.com/a/jv9qFtCB4u"},
+  {id:"stand",cat:"공부·일",name:"각도 조절 독서대",desc:"책을 세워두면 목과 어깨가 덜 아파요. 자격증 공부에 좋아요.",price:20000,partner:"https://link.coupang.com/a/juWHoGyejc"},
+  {id:"timer",cat:"공부·일",name:"뽀모도로 타이머",desc:"25분 집중, 5분 휴식. 폰 대신 타이머를 보니 딴짓이 줄어요.",price:12000,partner:"https://link.coupang.com/a/juWHzrBzYO"},
+  {id:"kettle",cat:"자취·살림",name:"전기포트",desc:"라면, 컵밥, 차까지. 자취 첫 가전으로 제일 많이 써요.",price:29000,partner:"https://link.coupang.com/a/juWIqyMI8G"},
+  {id:"fryer",cat:"자취·살림",name:"에어프라이어",desc:"냉동식품을 기름 없이 데워요. 배달 몇 번만 줄여도 본전이에요.",price:59000,partner:"https://link.coupang.com/a/jv9rG2SHxQ"},
+  {id:"box",cat:"자취·살림",name:"밀폐 반찬통 세트",desc:"한 번에 만들어 나눠 담으면 식비가 줄어요.",price:19000,partner:"https://link.coupang.com/a/juWIMxhjum"},
+  {id:"tap",cat:"건강·절약",name:"개별 스위치 멀티탭",desc:"안 쓰는 기기를 끄면 대기전력이 줄어요.",price:15000,partner:"https://link.coupang.com/a/juWIBe3BXo"},
+  {id:"tumbler",cat:"건강·절약",name:"보온 텀블러",desc:"카페 음료값 하루 1잔만 아껴도 한 달에 몇만 원이 남아요.",price:20000,partner:"https://link.coupang.com/a/jv9st54084"},
+  {id:"roller",cat:"건강·절약",name:"폼롤러",desc:"오래 앉거나 서 있던 날, 10분만 굴려도 몸이 풀려요.",price:15000,partner:"https://link.coupang.com/a/jv9tgfWoAS"},
+  {id:"app",cat:"무료 도구",name:"주휴수당 계산기",desc:"알바 중이라면 이번 주 주휴수당을 바로 계산해요.",price:0,link:"https://toss.im"},
+  {id:"pen",cat:"무료 도구",name:"네이버 맞춤법 검사기",desc:"자소서, 보고서 내기 전에 한 번 돌리면 실수가 줄어요.",price:0,link:"https://search.naver.com/search.naver?query=%EB%A7%9E%EC%B6%A4%EB%B2%95+%EA%B2%80%EC%82%AC%EA%B8%B0"},
   {id:"gift",cat:"무료 도구",name:"온통청년",desc:"월세 지원, 지원금 같은 청년 정책을 한곳에서 찾아요.",price:0,link:"https://www.youthcenter.go.kr"}
 ];
 const bens=[
@@ -210,34 +218,35 @@ const bens=[
   {amt:"최대 720만 원",name:"청년일자리 도약 장려금",desc:"비수도권 중소기업에 취업한 청년이면 지역에 따라 받을 수 있어요."}
 ];
 const qs=[
-  {q:"알바 끝나고 집에 오면 제일 먼저 하는 일은?",o:[["일단 눕는다. 다리가 퉁퉁 부었다","a"],["과제·시험공부 이어서 한다","s"],["뭐 먹을지 냉장고부터 연다","h"],["오늘 번 돈을 가계부에 적는다","m"]]},
-  {q:"이번 달 알바비가 들어왔다! 가장 먼저 사고 싶은 건?",o:[["편한 신발이나 깔창","a"],["집중 잘 되는 공부템","s"],["자취방 살림살이","h"],["안 산다. 바로 적금","m"]]},
-  {q:"내 알바 스타일에 가장 가까운 건?",o:[["카페·편의점·서빙, 하루 종일 서 있음","a"],["과외·학원 조교, 머리 쓰는 일","s"],["재택이나 짧은 단기 알바","h"],["시급 높은 것만 골라서 함","m"]]},
-  {q:"친구가 \"오늘 뭐 해?\" 물으면?",o:[["알바 가... (또)","a"],["도서관 가","s"],["장 보고 밥 해 먹어","h"],["돈 안 드는 거 하자","m"]]},
-  {q:"월말 통장 잔고를 봤을 때 내 반응은?",o:[["열심히 서 있었는데 왜 이것뿐...","a"],["책값이 생각보다 많이 나갔네","s"],["배달비가 범인이다","h"],["계획대로 남았다. 뿌듯","m"]]}
+  {q:"하루를 마치고 집에 오면 제일 먼저 하는 일은?",o:[["일단 눕는다. 오늘 너무 많이 움직였다","a"],["공부·자격증·사이드 프로젝트 이어서","s"],["뭐 먹을지 냉장고부터 연다","h"],["오늘 쓴 돈부터 확인한다","m"]]},
+  {q:"월급(용돈·알바비) 들어온 날, 제일 먼저 사고 싶은 건?",o:[["편한 신발이나 이어폰","a"],["공부·일 잘 되는 장비","s"],["집에 필요한 살림살이","h"],["안 산다. 바로 적금","m"]]},
+  {q:"내 평일에 가장 가까운 건?",o:[["출퇴근·이동이 길고 계속 움직인다","a"],["낮엔 일·학교, 밤엔 공부","s"],["혼자 사는 집에서 밥까지 해결","h"],["고정비부터 줄이는 계획파","m"]]},
+  {q:"친구가 \"주말에 뭐 해?\" 물으면?",o:[["밀린 잠 자야 돼","a"],["스터디 있어","s"],["장 보고 밥 해 먹어","h"],["돈 안 드는 거 하자","m"]]},
+  {q:"월말 통장 잔고를 봤을 때 내 반응은?",o:[["교통비랑 커피값이 다 가져갔네","a"],["강의·책값이 생각보다 많이 나갔네","s"],["배달비가 범인이다","h"],["계획대로 남았다. 뿌듯","m"]]}
 ];
 const types={
-  a:{name:"발바닥 장인형",desc:"하루 종일 서서 버티는 진짜 프로 알바생. 퇴근 후 발과 다리부터 챙겨야 오래 버텨요.",picks:["shoes","socks","battery"]},
-  s:{name:"밤샘 공부러형",desc:"알바와 공부를 같이 굴리는 갓생러. 짧은 시간에 집중하게 해주는 장비가 시간을 아껴줘요.",picks:["anc","timer","stand"]},
-  h:{name:"자취 생존왕형",desc:"혼자서도 잘 먹고 잘 사는 살림 고수. 식비와 전기요금만 잡아도 알바 몇 시간이 남아요.",picks:["kettle","box","tap"]},
-  m:{name:"짠테크 고수형",desc:"한 푼도 허투루 안 쓰는 계획파. 사는 것보다 받을 수 있는 돈부터 챙기는 게 이득이에요.",picks:["tap","box","timer"]}
+  a:{name:"출근 생존러형",desc:"매일 이동하고 버티는 현장형 청년. 발, 귀, 배터리만 챙겨도 하루가 덜 힘들어요.",picks:["shoes","anc","battery"]},
+  s:{name:"갓생 성장러형",desc:"일·학교와 공부를 같이 굴리는 성장형. 집중을 도와주는 장비가 시간을 아껴줘요.",picks:["laptop","timer","stand"]},
+  h:{name:"자취 생존왕형",desc:"혼자서도 잘 먹고 잘 사는 살림 고수. 식비만 잡아도 한 달에 몇 시간이 남아요.",picks:["kettle","fryer","box"]},
+  m:{name:"짠테크 고수형",desc:"한 푼도 허투루 안 쓰는 계획파. 작은 고정비를 줄이고, 받을 수 있는 돈부터 챙겨요.",picks:["tumbler","tap","roller"]}
 };
-const faces={a:"shoes",s:"anc",h:"kettle",m:"gift"};
+const faces={a:"shoes",s:"laptop",h:"kettle",m:"tumbler"};
 const $=id=>document.getElementById(id);
 const esc=x=>String(x).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const byId=Object.fromEntries(items.map(i=>[i.id,i]));
-const href=i=>i.link||i.partner;
-let wage=10320;try{const w=+localStorage.getItem("wage");if(w>=1000)wage=w}catch(e){}
-$("wage").value=wage;
+const href=i=>i.link||(i.partner.startsWith("P:")?"https://www.coupang.com/np/search?q="+encodeURIComponent(i.partner.slice(2)):i.partner);
+let wage=10320,mode="h",raw=10320;try{const w=+localStorage.getItem("wage"),md=localStorage.getItem("wmode");if(md==="m")mode="m";if(w>=1000)raw=w}catch(e){}
+const setW=()=>{wage=mode==="m"?raw/209:raw};setW();
+$("wage").value=raw;$("wmode").value=mode;$("wage").step=mode==="m"?10000:10;
 const hrs=p=>(p/wage).toFixed(1);
 let step=0,score={},last=null;
-function stick(){$("stick").innerHTML=["shoes","anc","kettle","timer","battery"].map(k=>{const i=byId[k];return `<div class="st">${art[k]}<b>${esc(i.name)}</b><small>알바 ${hrs(i.price)}시간</small></div>`}).join("")}
+function stick(){$("stick").innerHTML=["shoes","laptop","fryer","tumbler","anc"].map(k=>{const i=byId[k];return `<div class="st">${art[k]}<b>${esc(i.name)}</b><small>${hrs(i.price)}시간치</small></div>`}).join("")}
 const cats=["전체",...new Set(items.map(i=>i.cat))];let cur="전체";
 function chips(){$("chips").innerHTML=cats.map(c=>`<button type="button" aria-pressed="${c===cur}" data-c="${esc(c)}">${esc(c)}</button>`).join("")}
 function grid(){
   const t=$("q").value.trim().toLowerCase();
   const list=items.filter(i=>(cur==="전체"||i.cat===cur)&&(!t||(i.name+i.desc+i.cat).toLowerCase().includes(t)));
-  $("grid").innerHTML=list.length?list.map(i=>{const f=!i.price;return `<article class="card"><div class="art">${art[i.id]}</div><span class="tag">${f?"<b>무료</b>":`알바 <b>${hrs(i.price)}</b>시간`}</span><div class="bd"><span class="c">${esc(i.cat)}</span><h3>${esc(i.name)}</h3><p>${esc(i.desc)}</p>${f?"":`<span class="pr">약 ${i.price.toLocaleString("ko-KR")}원</span>`}<a class="btn${f?" alt":""}" href="${esc(href(i))}" target="_blank" rel="${f?"noopener":"sponsored noopener"}">${f?"바로 써보기":"쿠팡에서 보기"}</a></div></article>`}).join(""):`<p class="empty">"${esc($("q").value)}"에 맞는 물건이 없어요. 다른 단어로 찾거나 "전체"를 눌러 보세요.</p>`;
+  $("grid").innerHTML=list.length?list.map(i=>{const f=!i.price;return `<article class="card"><div class="art">${art[i.id]}</div><span class="tag">${f?"<b>무료</b>":`<b>${hrs(i.price)}</b>시간 일하면`}</span><div class="bd"><span class="c">${esc(i.cat)}</span><h3>${esc(i.name)}</h3><p>${esc(i.desc)}</p>${f?"":`<span class="pr">약 ${i.price.toLocaleString("ko-KR")}원</span>`}<a class="btn${f?" alt":""}" href="${esc(href(i))}" target="_blank" rel="${f?"noopener":"sponsored noopener"}">${f?"바로 써보기":"쿠팡에서 보기"}</a></div></article>`}).join(""):`<p class="empty">"${esc($("q").value)}"에 맞는 물건이 없어요. 다른 단어로 찾거나 "전체"를 눌러 보세요.</p>`;
 }
 function ask(){
   const q=qs[step];
@@ -246,17 +255,19 @@ function ask(){
 function result(k){
   last=k;const t=types[k];
   const sum=t.picks.reduce((a,p)=>a+byId[p].price,0);
-  $("qbox").innerHTML=`<div class="prog"><i style="width:100%"></i></div><div class="res"><div class="face">${art[faces[k]]}</div><div><div class="qn">내 알바 생존 유형은</div><h3 class="d">${esc(t.name)}</h3><p>${esc(t.desc)}</p><ul class="picks">${t.picks.map(p=>{const i=byId[p];return `<li><a href="${esc(href(i))}" target="_blank" rel="sponsored noopener">${esc(i.name)}<span>알바 ${hrs(i.price)}시간</span></a></li>`}).join("")}</ul><p>세 개 다 사려면 알바 <b>${hrs(sum)}시간</b>이에요.${k==="m"?" 그 전에 아래 청년 혜택부터 확인해 보세요.":""}</p><div class="racts"><button class="btn" type="button" id="share">결과 공유하기</button><button class="btn alt" type="button" id="again">다시 하기</button></div><div class="toast" id="toast"></div></div></div>`;
+  $("qbox").innerHTML=`<div class="prog"><i style="width:100%"></i></div><div class="res"><div class="face">${art[faces[k]]}</div><div><div class="qn">내 생존 유형은</div><h3 class="d">${esc(t.name)}</h3><p>${esc(t.desc)}</p><ul class="picks">${t.picks.map(p=>{const i=byId[p];return `<li><a href="${esc(href(i))}" target="_blank" rel="sponsored noopener">${esc(i.name)}<span>${hrs(i.price)}시간</span></a></li>`}).join("")}</ul><p>세 개 다 사려면 <b>${hrs(sum)}시간</b> 일하면 돼요.${k==="m"?" 그 전에 아래 청년 혜택부터 확인해 보세요.":""}</p><div class="racts"><button class="btn" type="button" id="share">결과 공유하기</button><button class="btn alt" type="button" id="again">다시 하기</button></div><div class="toast" id="toast"></div></div></div>`;
 }
 $("chips").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;cur=b.dataset.c;chips();grid()});
 $("q").addEventListener("input",grid);
-$("wage").addEventListener("input",e=>{const v=+e.target.value;if(v>=1000){wage=v;try{localStorage.setItem("wage",v)}catch(x){}grid();stick();if(last)result(last)}});
+const rerun=()=>{setW();try{localStorage.setItem("wage",raw);localStorage.setItem("wmode",mode)}catch(x){}grid();stick();if(last)result(last)};
+$("wage").addEventListener("input",e=>{const v=+e.target.value;if(v>=1000){raw=v;rerun()}});
+$("wmode").addEventListener("change",e=>{mode=e.target.value;raw=mode==="m"?2157000:10320;$("wage").value=raw;$("wage").step=mode==="m"?10000:10;rerun()});
 $("bens").innerHTML=bens.map(b=>`<div class="ben"><div class="amt d">${esc(b.amt)}</div><h3>${esc(b.name)}</h3><p>${esc(b.desc)}</p></div>`).join("");
 $("qbox").addEventListener("click",async e=>{
   const b=e.target.closest("button");if(!b)return;
   if(b.dataset.k){score[b.dataset.k]=(score[b.dataset.k]||0)+1;step++;if(step<qs.length)ask();else{const k=Object.entries(score).sort((x,y)=>y[1]-x[1])[0][0];result(k);try{history.replaceState(null,"","#result-"+k)}catch(x){}}}
   else if(b.id==="again"){step=0;score={};last=null;ask()}
-  else if(b.id==="share"){const txt=`나는 "${types[last].name}" 알바생이래! 너는 무슨 유형이야? ${location.href.split("#")[0]}`;try{await navigator.clipboard.writeText(txt);$("toast").textContent="복사했어요. 카톡이나 인스타에 붙여넣어 보세요."}catch(x){$("toast").textContent=txt}}
+  else if(b.id==="share"){const txt=`나는 "${types[last].name}" 청년이래! 너는 무슨 유형이야? ${location.href.split("#")[0]}`;try{await navigator.clipboard.writeText(txt);$("toast").textContent="복사했어요. 카톡이나 인스타에 붙여넣어 보세요."}catch(x){$("toast").textContent=txt}}
 });
 const m=location.hash.match(/^#result-([ashm])$/);
 if(m)result(m[1]);else ask();
